@@ -19,6 +19,10 @@ export default class Nfabi extends Base {
         return this.client.send("POST", "/nfabi/cancela", payload);
     }
 
+    public async substitui(payload: any): Promise<any>{
+        return this.client.send("POST", "/nfabi/substitui", payload);
+    }
+
     public async parcela(payload: any): Promise<any>{
         return this.client.send("POST", "/nfabi/parcela", payload);
     }

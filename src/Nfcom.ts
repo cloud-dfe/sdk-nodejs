@@ -19,6 +19,10 @@ export default class Nfcom extends Base {
         return this.client.send("POST", "/nfcom/cancela", payload);
     }
 
+    public async substitui(payload: any): Promise<any>{
+        return this.client.send("POST", "/nfcom/substitui", payload);
+    }
+
     public async busca(payload: any): Promise<any>{
         return this.client.send("POST", "/nfcom/busca", payload);
     }

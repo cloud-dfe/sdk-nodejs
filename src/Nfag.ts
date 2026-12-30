@@ -19,6 +19,10 @@ export default class Nfag extends Base {
         return this.client.send("POST", "/nfag/cancela", payload);
     }
 
+    public async substitui(payload: any): Promise<any>{
+        return this.client.send("POST", "/nfag/substitui", payload);
+    }
+
     public async busca(payload: any): Promise<any>{
         return this.client.send("POST", "/nfag/busca", payload);
     }
